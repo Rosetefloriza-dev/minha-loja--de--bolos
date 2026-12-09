@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Loja de Bolos</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src= "js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Minha Loja de Bolos</h1>
+           <nav>
+                <a href="#inicio">Início</a>
+                <a href="#bolos">Nossos Bolos</a>
+                <a href="#carrinho">carrinho</a>
+            </nav>
+    </header>
+    
+   
+    <main>
+        <section id="inicio">
+            <h2>Bolos feitos com carinho</h2>
+            <p>
+                aqui você encontra bolos deliciosos,
+                preparados
+                especilamente para você.
+            </p>
+
+            <div class="lista-bolos">
+                <div class="card-bolo">
+                    <h3>Bolo de Chocolate</h3>
+                    <img src="imagens/bolo-chocolate.png" alt="Bolo de chocolate">
+                <p>Bolo de chocolate com recheio de chocolate</p>
+                <p>Preço: R$ 95,00 </p>
+                <button class="botao-pedido" data-bolo="Bolo de Chocolate" data-preco="95">Fazer pedido
+                </button>
+            </div>
+
+            <div class="card-bolo">
+                <h3>Bolo de morango</h3>
+                <img src="imagens/bolo-morango.png" alt="Bolo de morango">
+                <p>Bolo branco com recheio de morango</p>
+                <p>Preço: R$ 95,00</p>
+                <button class="botao-pedido" data-bolo="Bolo de morango"data-preco="95">Fazer pedido</button>
+            </div>
+
+             <div class="card-bolo">
+                <h3>Bolo de  Leite Ninho</h3>
+                <img src="imagens/bolo-ninho.png" alt="Bolo de ninho">
+                <p>Bolo branco com recheio de Leite Ninho</p>
+                <p>Preço: R$ 95,00</p>
+                <button class="botao-pedido" data-bolo="Bolo de Leite Ninho"data-preco="95">Fazer pedido</button>
+            </div>
+
+             <div class="card-bolo">
+                <h3>Bolo de Maracujá</h3>
+                <img src="imagens/bolo-maracuja.png" alt="Bolo de maracujá">
+                <p>Bolo branco com recheio de maracujá</p>
+                <p>Preço: R$ 95,00</p>
+                <button class="botao-pedido" data-bolo="Bolo de Maracujá"data-preco="95">Fazer pedido</button>
+            </div>
+        </section>
+
+         <section id="carrinho">
+      <h2>
+        <button id="abrir-carrinho">
+    🛒 Meu carrinho
+    <span id="contador-carrinho">0</span>
+        </button>
+    </h2>
+
+      <ul id="lista-carrinho">
+
+      </ul>
+      <button id="finalizar-pedido">
+    Finalizar Pedido
+</button>
+<div id="formulario-pedido" hidden>
+    <button id="enviar-whatsapp" type="button">
+    Enviar pedido pelo WhatsApp 💚
+</button>
+
+    <h2>Seus dados para encomenda 🎂</h2>
+
+    <label for="nome-cliente">Nome completo:</label>
+    <input type="text" id="nome-cliente" placeholder="Digite seu nome">
+
+    <label for="telefone-cliente">WhatsApp:</label>
+    <input type="tel" id="telefone-cliente" placeholder="Seu telefone">
+
+    <label for="data-entrega">Data da entrega:</label>
+    <input type="date" id="data-entrega">
+
+    <label for="observacoes">Observações:</label>
+    <textarea id="observacoes" placeholder="Conte como deseja seu bolo"></textarea>
+
+</div>
+
+   </section>
+    </main>   
+</body>
+</html>

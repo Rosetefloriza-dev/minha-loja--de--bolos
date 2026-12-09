@@ -1,0 +1,319 @@
+
+/* =================================
+   1. CONFIGURAÇÕES GERAIS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff9f5;
+    color: #49332e;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   2. CABEÇALHO
+================================= */
+
+header {
+    background-color: #f4d8d5;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #713e35;
+    text-align: left;
+}
+
+
+/* =================================
+   3. MENU
+================================= */
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #783f45;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #bd6875;
+}
+
+
+/* =================================
+   4. CONTEÚDO PRINCIPAL
+================================= */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+
+/* =================================
+   5. APRESENTAÇÃO DA LOJA
+================================= */
+
+#inicio {
+    position: relative;
+    overflow: hidden;
+    background-color: #fff9f5;
+    border-radius: 20px;
+    padding: 45px 15px;
+    text-align: center;
+}
+
+#inicio h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #713e35;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+#inicio p {
+    font-family: 'Caveat', cursive;
+    font-size: 26px;
+    color: #80645d;
+    text-align: center;
+}
+
+
+/* FLORES SUAVES NOS CANTOS */
+
+#inicio::before,
+#inicio::after {
+    content: "";
+    position: absolute;
+    width: 75px;
+    height: 75px;
+    opacity: 0.35;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse at 50% 12%, #d9a39a 0 12%, transparent 13%),
+        radial-gradient(ellipse at 88% 50%, #d9a39a 0 12%, transparent 13%),
+        radial-gradient(ellipse at 50% 88%, #d9a39a 0 12%, transparent 13%),
+        radial-gradient(ellipse at 12% 50%, #d9a39a 0 12%, transparent 13%),
+        radial-gradient(circle at 50% 50%, #c99b70 0 9%, transparent 10%);
+}
+
+#inicio::before {
+    top: 5px;
+    left: 8px;
+}
+
+#inicio::after {
+    bottom: 5px;
+    right: 8px;
+}
+
+
+/* =================================
+   6. LISTA DE BOLOS
+================================= */
+
+.lista-bolos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+
+/* =================================
+   7. CARTÕES DOS BOLOS
+================================= */
+
+.card-bolo {
+    background-color: white;
+    width: 260px;
+    padding: 18px;
+    border: 1px solid #f0ded8;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(90, 50, 40, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-bolo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(90, 50, 40, 0.15);
+}
+
+.card-bolo h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 25px;
+    color: #713e35;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.card-bolo img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+.card-bolo p {
+    margin-bottom: 10px;
+    color: #70564f;
+}
+
+.card-bolo p:nth-of-type(2) {
+    font-weight: bold;
+    color: #a34e60;
+}
+
+
+/* =================================
+   8. BOTÕES
+================================= */
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #a95768;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #803e50;
+}
+
+
+/* =================================
+   9. CARRINHO
+================================= */
+
+#carrinho {
+    position: relative;
+    background-color: #f8e9e5;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 15px;
+}
+
+#carrinho h2 {
+    font-family: 'Dancing Script', cursive;
+    color: #783f45;
+    font-size: 32px;
+}
+
+#abrir-carrinho {
+    background-color: #783f45;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* CONTADOR DO CARRINHO */
+
+#contador-carrinho {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 32px;
+    height: 32px;
+    padding: 0 8px;
+    background-color: #c94f67;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 8px;
+    margin: 0;
+}
+
+/* ITENS DO CARRINHO */
+
+#lista-carrinho {
+    margin-top: 20px;
+    list-style: none;
+}
+
+#lista-carrinho li {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#lista-carrinho li span {
+    flex: 1;
+}
+
+#lista-carrinho button {
+    padding: 5px 12px;
+    font-size: 18px;
+}
+
+
+/* =================================
+   10. RESPONSIVIDADE
+================================= */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 34px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #inicio h2 {
+        font-size: 32px;
+    }
+
+    .card-bolo {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #lista-carrinho li {
+        font-size: 14px;
+    }
+}                                         
